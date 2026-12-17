@@ -1,0 +1,14 @@
+# 설치 파일은 저장소가 아니라 GitHub Releases 에 올린다
+*.exe
+*.msi
+*.zip
+*.pdb
+
+# 개인 작업 공간과 OS 부산물
+_work/
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+.env*
