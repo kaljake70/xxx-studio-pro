@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>xXx Studio — 캡처 · 편집 · 보기 · 스티커 · 배경 지우기</title>
-  <meta name="description" content="화면 캡처부터 이미지 편집, 보기, 스티커 제작, 배경 지우기까지 한 번에 설치하는 Windows 용 작업 도구 모음 xXx Studio.">
+  <title>xXx Studio — Capture · Edit · View · Stickers · Background removal</title>
+  <meta name="description" content="xXx Studio is a Windows toolkit that installs screen capture, image editing, viewing, sticker making and background removal in one go.">
+  <link rel="alternate" hreflang="en" href="https://kaljake70.github.io/xxx-studio-pro/">
+  <link rel="alternate" hreflang="ko" href="https://kaljake70.github.io/xxx-studio-pro/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://kaljake70.github.io/xxx-studio-pro/">
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -50,51 +53,54 @@
     .note { background: #1b1826; border-left: 3px solid #eab308; border-radius: 6px; padding: 12px 16px; color: #cbd5e1; }
     footer { text-align: center; color: #7c879b; font-size: 0.85rem; margin-top: 48px; }
     footer a { color: #a5b4fc; }
+    .lang { text-align: right; font-size: 0.9rem; color: #7c879b; margin: 0 0 16px; }
+    .lang a { color: #a5b4fc; }
   </style>
 </head>
 <body>
 <main>
+  <nav class="lang" aria-label="Language"><strong>English</strong> · <a href="ko/" hreflang="ko" lang="ko">한국어</a></nav>
   <header>
     <h1>xXx Studio</h1>
-    <p class="lead">화면 캡처부터 이미지 편집, 보기, 스티커 제작, 배경 지우기까지. 한 번의 설치로 쓰는 Windows 용 작업 도구 모음입니다.</p>
+    <p class="lead">From screen capture to image editing, viewing, sticker making and background removal. A Windows toolkit you set up with a single install.</p>
     <div class="card">
-      <a class="btn" id="download" href="https://github.com/kaljake70/xxx-studio-pro/releases/latest/download/xXxStudio-Setup-x64.exe">Windows 용 내려받기</a>
-      <p class="meta" id="version">최신 버전 · Windows 10/11 64비트</p>
-      <p class="meta"><a href="https://github.com/kaljake70/xxx-studio-pro/releases">지난 버전</a> · <a href="https://github.com/kaljake70/xxx-studio-pro/blob/main/CHANGELOG.md">변경 이력</a></p>
+      <a class="btn" id="download" href="https://github.com/kaljake70/xxx-studio-pro/releases/latest/download/xXxStudio-Setup-x64.exe">Download for Windows</a>
+      <p class="meta" id="version">Latest version · Windows 10/11 64-bit</p>
+      <p class="meta"><a href="https://github.com/kaljake70/xxx-studio-pro/releases">Older versions</a> · <a href="https://github.com/kaljake70/xxx-studio-pro/blob/main/CHANGELOG.md">Changelog</a></p>
     </div>
   </header>
 
-  <h2>들어 있는 앱</h2>
+  <h2>Included apps</h2>
   <div class="grid">
-    <div class="app"><h3>xXx Studio</h3><p>그림과 문서를 만들고 편집하는 본 편집기. 인터넷 연결이 필요합니다.</p></div>
-    <div class="app"><h3>xXx Capture</h3><p>화면 캡처, 주석, 글자 인식, 녹화와 GIF, 색 도구, 화면 눈금자, 돋보기.</p></div>
-    <div class="app"><h3>xXx Viewer</h3><p>이미지를 빠르게 넘겨 보는 보기 프로그램.</p></div>
-    <div class="app"><h3>xXx Sticker</h3><p>애니메이션 스티커 편집기.</p></div>
-    <div class="app"><h3>xXx 배경 분리</h3><p>이미지 배경 지우기. 처리는 내 PC 안에서 이루어집니다.</p></div>
-    <div class="app"><h3>xXx 간편 편집기</h3><p>빠른 이미지 주석과 모자이크 편집.</p></div>
-    <div class="app"><h3>PromptDeck</h3><p>프롬프트와 메모 관리. 사용자 지정 설치에서 선택합니다.</p></div>
+    <div class="app"><h3>xXx Studio</h3><p>The main editor for creating and editing drawings and documents. Needs an internet connection.</p></div>
+    <div class="app"><h3>xXx Capture</h3><p>Screen capture, annotation, text recognition, recording and GIF, color tools, screen ruler, magnifier.</p></div>
+    <div class="app"><h3>xXx Viewer</h3><p>A fast image viewer for flipping through pictures.</p></div>
+    <div class="app"><h3>xXx Sticker</h3><p>An animated sticker editor.</p></div>
+    <div class="app"><h3>xXx Background Remover</h3><p>Removes image backgrounds. Processing happens on your PC.</p></div>
+    <div class="app"><h3>xXx Quick Editor</h3><p>Quick image annotation and mosaic editing.</p></div>
+    <div class="app"><h3>PromptDeck</h3><p>Manage prompts and notes. Select it under Custom installation.</p></div>
   </div>
 
-  <h2>설치 방법</h2>
+  <h2>How to install</h2>
   <ol>
-    <li>위 버튼으로 <code>xXxStudio-Setup-x64.exe</code> 를 내려받습니다.</li>
-    <li>파일을 실행하고, 언어와 설치할 앱을 고른 뒤 "설치"를 누릅니다. 관리자 권한은 필요하지 않습니다.</li>
+    <li>Download <code>xXxStudio-Setup-x64.exe</code> with the button above.</li>
+    <li>Run the file, choose a language and the apps to install, then click "Install". No administrator rights are needed.</li>
   </ol>
-  <p class="note">설치 파일에는 코드 서명이 없어 Windows SmartScreen 이 경고할 수 있습니다. <strong>추가 정보 → 실행</strong> 을 누르면 설치가 진행됩니다. 파일의 SHA-256 값은 <a href="https://github.com/kaljake70/xxx-studio-pro#파일-확인-sha-256" style="color:#a5b4fc">README</a> 에서 확인할 수 있습니다.</p>
+  <p class="note">The installer is not code-signed, so Windows SmartScreen may show a warning. Click <strong>More info → Run anyway</strong> to continue. The file's SHA-256 value is listed in the <a href="https://github.com/kaljake70/xxx-studio-pro#file-verification-sha-256" style="color:#a5b4fc">README</a>.</p>
 
-  <h2>시스템 요구 사항</h2>
+  <h2>System requirements</h2>
   <ul>
-    <li>Windows 10 또는 Windows 11, 64비트(x64)</li>
-    <li>.NET 런타임은 설치 파일에 들어 있습니다. WebView2 런타임이 없으면 설치 중에 함께 설치됩니다.</li>
+    <li>Windows 10 or Windows 11, 64-bit (x64)</li>
+    <li>The .NET runtime is included in the installer. The WebView2 Runtime is installed during setup if it is missing.</li>
   </ul>
 
   <footer>
-    <a href="https://github.com/kaljake70/xxx-studio-pro">GitHub 저장소</a> ·
-    <a href="https://github.com/kaljake70/xxx-studio-pro/blob/main/THIRD_PARTY_NOTICES.md">오픈소스 라이선스</a>
+    <a href="https://github.com/kaljake70/xxx-studio-pro">GitHub repository</a> ·
+    <a href="https://github.com/kaljake70/xxx-studio-pro/blob/main/THIRD_PARTY_NOTICES.md">Open source licenses</a>
   </footer>
 </main>
 <script>
-  // 최신 릴리스의 버전과 파일 크기를 표시한다. 실패하면 고정 내려받기 주소를 그대로 둔다.
+  // Show the latest release version and file size. On failure, keep the fixed download link.
   (function () {
     var ASSET = 'xXxStudio-Setup-x64.exe';
     fetch('https://api.github.com/repos/kaljake70/xxx-studio-pro/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
@@ -103,14 +109,14 @@
         var ver = String(rel.tag_name || '').replace(/^v/, '');
         if (!ver) return;
         var asset = (rel.assets || []).filter(function (a) { return a.name === ASSET; })[0];
-        var parts = ['버전 ' + ver];
+        var parts = ['Version ' + ver];
         if (asset && asset.size) parts.push(Math.round(asset.size / 1048576) + ' MB');
         if (rel.published_at) parts.push(rel.published_at.slice(0, 10));
-        parts.push('Windows 10/11 64비트');
+        parts.push('Windows 10/11 64-bit');
         document.getElementById('version').textContent = parts.join(' · ');
         if (asset && asset.browser_download_url) document.getElementById('download').href = asset.browser_download_url;
       })
-      .catch(function () { /* 고정 주소 유지 */ });
+      .catch(function () { /* keep the fixed link */ });
   })();
 </script>
 </body>

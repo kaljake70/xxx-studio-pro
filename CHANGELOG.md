@@ -1,28 +1,30 @@
-# 변경 이력
+# Changelog
+
+**English** | [한국어](CHANGELOG.ko.md)
 
 ## 1.1.36 (2026-12-17)
 
-처음으로 공개하는 버전입니다. 한 번의 설치로 xXx Studio, Capture, Viewer, Sticker, 배경 분리, 간편 편집기를 넣을 수 있고, PromptDeck 은 사용자 지정 설치에서 고를 수 있습니다.
+The first public release. One installer adds xXx Studio, Capture, Viewer, Sticker, Background Remover and Quick Editor. PromptDeck can be selected under Custom installation.
 
-### 새로 생긴 것
+### New
 
-- **색 도구**: 화면에서 색을 여러 개 뽑고, 이미지에서 팔레트를 추출하고, 그라디언트와 색 조화를 만들 수 있습니다. 명도 대비 검사, 색각 이상 미리 보기, 자주 쓰는 색 고정, 여러 형식으로 내보내기를 지원합니다.
-- **화면 눈금자**: 크기를 조절하고 중심을 기준으로 자유롭게 돌릴 수 있습니다. 배경 투명도와 테마를 바꿀 수 있고 각도기로 전환할 수 있습니다.
-- **색 추출기와 돋보기**: 확대 격자로 정확한 픽셀 색을 고르고 HEX, RGB, HSL, HSV 로 복사합니다.
-- **전역 단축키**: 녹화 시작과 중지, 마지막 캡처 올리기, 테마 전환 등 앱 기능에 원하는 단축키를 지정할 수 있습니다.
-- **화면 녹화**: 녹화 창과 진행 표시, 간격 캡처 화면을 새로 다듬었습니다.
-- **캡처 편집기**: 말풍선(꼬리 여러 개, 꼬리 구부리기)과 이미지 넣기 주석이 추가되었습니다.
-- **가장자리 도구 모음**: 모든 버튼에 읽기 쉬운 자세한 설명 풍선이 붙었습니다.
-- **대시보드와 설정**: 캡처 기록을 큰 미리 보기와 이미지 보기 창으로 확인할 수 있습니다.
+- **Color tools**: Pick multiple colors from the screen, extract a palette from an image, and build gradients and color harmonies. Includes a contrast checker, color vision deficiency preview, pinned favorite colors, and export to several formats.
+- **Screen ruler**: Resize it and rotate it freely around its center. Change the background opacity and theme, and switch to a protractor.
+- **Color picker and magnifier**: Pick the exact pixel color on a zoomed grid and copy it as HEX, RGB, HSL or HSV.
+- **Global shortcuts**: Assign your own shortcuts to app actions such as starting and stopping recording, uploading the last capture, and switching themes.
+- **Screen recording**: Redesigned recording window, progress indicator and interval capture screen.
+- **Capture editor**: New speech bubble annotation (multiple tails, curved tails) and image insert annotation.
+- **Edge toolbar**: Every button now has an easy-to-read, detailed tooltip.
+- **Dashboard and settings**: Browse capture history with large previews and an image viewer window.
 
-### 고친 것
+### Fixed
 
-- 돋보기를 오래 쓰면 화면 그리기가 멈출 수 있던 문제를 고쳤습니다.
-- 십자선의 정보 상자가 커서를 따라 잔상으로 남던 문제를 고쳤습니다.
-- 녹화가 길어지면 인코딩이 멈추거나 깔끔하게 끝나지 않던 문제를 고쳤습니다.
-- 색 추출 결과 창이 떠 있어도 도구 모음을 계속 누를 수 있습니다.
-- 눈금자를 연 직후에도 단축키가 바로 동작합니다.
-- 고정한 색 견본이 화면 밖으로 나가지 않습니다.
-- 화면 배율이 125%, 150% 일 때 설정 창의 글자와 아이콘이 잘리던 문제를 고쳤습니다.
-- 밝은 테마와 어두운 테마를 바꿀 때 설정 창 일부가 이전 색으로 남던 문제를 고쳤습니다.
-- Viewer 가 같은 미리 보기 그림을 두 번 만들던 문제를 고쳤습니다.
+- Fixed an issue where the screen could stop redrawing after using the magnifier for a long time.
+- Fixed the crosshair info box leaving trails behind the cursor.
+- Fixed encoding stalling or not finishing cleanly during long recordings.
+- The toolbar stays clickable while the color pick result window is open.
+- Shortcuts work right after opening the ruler.
+- Pinned color swatches no longer move off screen.
+- Fixed text and icons being cut off in the settings window at 125% and 150% display scaling.
+- Fixed parts of the settings window keeping the old colors when switching between light and dark themes.
+- Fixed Viewer generating the same preview image twice.
